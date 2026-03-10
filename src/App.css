@@ -1,0 +1,31 @@
+.container{
+     border: 10px;
+     background-color: blueviolet;
+     color:whitesmoke;
+}
+
+.formSection{
+     background-color: aquamarine; 
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center ;
+     height: 50vh;
+}
+.inputDiv input{
+     width: 15rem;
+     height:2rem;
+     
+
+}
+.submitBtn{
+     border: 2px solid black;
+     color: violet;
+     border-radius: 5px;
+     padding: 5px 10px;
+     margin-top: 5px;
+}
+
+.formSection h2{
+     color: cadetblue;
+}
