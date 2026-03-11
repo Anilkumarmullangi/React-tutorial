@@ -10,6 +10,8 @@ import SampleArray from './SampleArray'
 import TempLit from './TempLit'
 import UserPage from './UserPage'
 import Employee from './Employee'
+import Circuit from './Circuit'
+import MultiState from './MultiState'
 
 
 // const user={
@@ -51,7 +53,9 @@ const App = () => {
           {/*<FormExample/>*/}
           
          { /*<UserPage/>*/}
-         <Employee/>
+       {  /*<Employee/>*/}
+       { /*  <Circuit/> */}
+       <MultiState/>
         </div>
   )
 }
